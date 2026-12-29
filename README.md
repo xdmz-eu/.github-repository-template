@@ -1,0 +1,1 @@
+# .github-repository-template-sha256
